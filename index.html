@@ -13,7 +13,7 @@
 
   <title>Nurkholish A. — Software & Embedded Developer</title>
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2338bdf8'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='ui-monospace,monospace' font-size='44' font-weight='800' fill='%23001018'%3En%3C/text%3E%3Ccircle cx='48' cy='16' r='5' fill='%2334d399'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,9 +29,9 @@
 
   <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#home" class="brand">
-        <span class="brand-mark">N</span>
-        <span class="brand-text">Nurkholish</span>
+      <a href="#home" class="brand" aria-label="Nurkholish — home">
+        <span class="brand-mark" aria-hidden="true">n</span>
+        <span class="brand-text">nurkholish</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#about">About</a>
@@ -71,6 +71,23 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
           <a href="https://www.upwork.com/freelancers/~0115eeeb46767c37cb" target="_blank" rel="noopener" class="btn btn-ghost">Hire on Upwork</a>
+        </div>
+
+        <div class="console reveal" aria-label="About snapshot">
+          <div class="console-bar">
+            <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="title">~/nurkholish — bash</span>
+            <span style="width:42px"></span>
+          </div>
+          <div class="console-body">
+            <div><span class="prompt">$</span> <span class="cmd">whois nurkholish</span></div>
+            <div><span class="key">role</span><span class="val">Software &amp; Embedded Developer</span></div>
+            <div><span class="key">based</span><span class="val">Boyolali, Indonesia <span class="pop">(GMT+7)</span></span></div>
+            <div><span class="key">stack</span><span class="val">C · C++ · C# · Qt · Android · React</span></div>
+            <div><span class="key">shipped</span><span class="val"><span class="pop">60+</span> projects · <span class="pop">11K+</span> hours</span></div>
+            <div><span class="key">rating</span><span class="val"><span class="star">★★★★★</span> 5.0 (28 reviews)</span></div>
+            <div><span class="key">status</span><span class="val"><span class="ok">available_for_hire</span><span class="cursor"></span></span></div>
+          </div>
         </div>
 
         <div class="badges reveal">
@@ -116,7 +133,7 @@
     <section id="about" class="section about">
       <div class="container about-grid">
         <div class="about-left reveal">
-          <p class="section-eyebrow">About</p>
+          <p class="section-eyebrow" data-num="01">About</p>
           <h2 class="section-title">Hardware-to-software, end to end.</h2>
           <p class="lead">
             I help teams ship reliable software across the full stack — from microcontroller firmware
@@ -163,7 +180,7 @@
     <section id="skills" class="section skills">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-eyebrow">Skills</p>
+          <p class="section-eyebrow" data-num="02">Skills</p>
           <h2 class="section-title">A wide stack, sharpened by 11K hours.</h2>
           <p class="muted">From firmware bring-up to bilingual web admin panels — here's what I reach for.</p>
         </div>
@@ -238,7 +255,7 @@
     <section id="projects" class="section projects">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-eyebrow">Selected work</p>
+          <p class="section-eyebrow" data-num="03">Selected work</p>
           <h2 class="section-title">A sample of what I've shipped.</h2>
           <p class="muted">Drawn from 60+ contracts. Many under NDA — these are highlights I can share.</p>
         </div>
@@ -343,7 +360,7 @@
     <section id="testimonials" class="section testimonials">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-eyebrow">Reviews</p>
+          <p class="section-eyebrow" data-num="04">Reviews</p>
           <h2 class="section-title">What clients say.</h2>
           <p class="muted">5.0 average across 28 reviews on Upwork.</p>
         </div>
@@ -372,7 +389,7 @@
 
     <section id="contact" class="section contact">
       <div class="container contact-inner reveal">
-        <p class="section-eyebrow">Contact</p>
+        <p class="section-eyebrow" data-num="05">Contact</p>
         <h2 class="section-title">Let's build something.</h2>
         <p class="lead muted">
           Have a hardware idea, a desktop app, an Android product, or a web platform that needs
@@ -397,7 +414,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p class="muted small">© <span id="year"></span> Nurkholish A. — Software &amp; Embedded Developer.</p>
-      <p class="muted small">Built with care · Hosted on GitHub Pages</p>
+      <p class="signature">/* shipping <span class="accent">bytes &amp; signals</span> from Boyolali, Indonesia */</p>
     </div>
   </footer>
 
