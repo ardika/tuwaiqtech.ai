@@ -356,15 +356,36 @@ button {
   gap: 12px;
   flex-wrap: wrap;
   justify-content: center;
-  margin-bottom: 64px;
+  margin-bottom: 36px;
 }
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.badge svg { width: 16px; height: 16px; color: var(--accent); flex-shrink: 0; }
+.badge strong { color: var(--text); font-weight: 600; }
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  grid-template-columns: repeat(4, minmax(110px, 1fr));
   gap: 24px;
   width: 100%;
-  max-width: 600px;
+  max-width: 720px;
   padding: 24px;
   border-radius: var(--radius-lg);
   background: var(--surface);
@@ -571,6 +592,11 @@ button {
   gap: 20px;
 }
 .project { padding: 0; overflow: hidden; }
+.project.featured {
+  grid-column: 1 / -1;
+}
+.project.featured .project-cover { height: 200px; }
+.project.featured .project-emoji { font-size: 64px; }
 .project-cover {
   height: 160px;
   background: linear-gradient(135deg, var(--c1, var(--accent)), var(--c2, var(--accent-2)));
@@ -578,6 +604,21 @@ button {
   place-items: center;
   position: relative;
   overflow: hidden;
+}
+.badge-pill {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 .project-cover::after {
   content: "";
@@ -599,6 +640,34 @@ button {
   transition: gap 0.2s;
 }
 .link:hover { gap: 8px; }
+
+/* =========================
+   Testimonials
+   ========================= */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+.testimonial .stars {
+  color: #fbbf24;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+.testimonial blockquote {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+.testimonial figcaption { margin-top: auto; }
 
 /* =========================
    Contact
@@ -711,6 +780,9 @@ button {
   .section { padding: 80px 0; }
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .profile-card { position: static; }
-  .hero-stats { grid-template-columns: repeat(3, 1fr); padding: 18px; gap: 12px; }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); padding: 18px; gap: 16px; }
   .footer-inner { justify-content: center; text-align: center; }
+  .project.featured { grid-column: auto; }
+  .project.featured .project-cover { height: 160px; }
+  .project.featured .project-emoji { font-size: 48px; }
 }
